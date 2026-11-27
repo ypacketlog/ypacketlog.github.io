@@ -1,4 +1,7 @@
 baseURL = "https://ypacketlog.github.io/"
-languageCode = "zh-cn"
+locale = "zh-cn"
 title = "ypacketlog"
 theme = "PaperMod"
+
+[params]
+  comments = true
